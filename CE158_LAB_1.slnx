@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="GradeCalculator/GradeCalculator.csproj" />
+  <Project Path="Menu-Driven Calculator/Menu-Driven Calculator.csproj" />
+  <Project Path="NumberGuessingGame/NumberGuessingGame.csproj" />
+</Solution>
